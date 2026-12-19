@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CarePoint Physiotherapy — Practice Website</title>
+<meta name="description" content="Sample practice website for a physiotherapy clinic with treatment search, FAQ accordion and appointment booking.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#">Care<span>Point</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#treatments">Treatments</a>
+    <a href="#team">Our Team</a>
+    <a href="#faq">FAQ</a>
+    <a href="#book" class="btn btn-small">Book Appointment</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <p class="eyebrow">Sample practice project</p>
+    <h1>Move better. Live stronger.</h1>
+    <p>Gentle, guided physiotherapy for back pain, sports injuries and post-surgery recovery — with a clear plan from day one.</p>
+    <div class="hero-actions">
+      <a href="#book" class="btn">Book a First Visit</a>
+      <a href="#treatments" class="btn btn-ghost">Explore Treatments</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>Clinic hours (sample)</h3>
+    <ul>
+      <li><strong>Mon–Fri</strong> 10 AM – 8 PM</li>
+      <li><strong>Saturday</strong> 10 AM – 4 PM</li>
+      <li><strong>Sunday</strong> Closed</li>
+    </ul>
+    <p class="muted">First assessment includes a movement check and a home exercise plan.</p>
+  </div>
+</section>
+
+<section id="treatments" class="section">
+  <h2>Treatments</h2>
+  <p class="section-sub">Search by problem area or filter by treatment type. All details are sample data.</p>
+  <div class="toolbar">
+    <input type="search" id="treatmentSearch" placeholder="Search, e.g. back, knee, sports">
+    <select id="treatmentFilter">
+      <option value="all">All types</option>
+      <option value="pain">Pain relief</option>
+      <option value="rehab">Rehabilitation</option>
+      <option value="sports">Sports</option>
+    </select>
+  </div>
+  <div class="grid" id="treatmentGrid"></div>
+  <p class="empty" id="treatmentEmpty" hidden>No sample treatment matches your search.</p>
+</section>
+
+<section id="team" class="section alt">
+  <h2>Meet the sample team</h2>
+  <div class="grid three">
+    <article class="card"><div class="avatar">SA</div><h3>Dr. Sara Ahmed</h3><p>Sample lead physiotherapist — spine and posture care.</p></article>
+    <article class="card"><div class="avatar">BK</div><h3>Bilal Khan</h3><p>Sample sports rehab specialist — knee and shoulder injuries.</p></article>
+    <article class="card"><div class="avatar">MR</div><h3>Mariam Raza</h3><p>Sample neuro rehab therapist — balance and mobility training.</p></article>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <h2>Common questions</h2>
+  <div class="faq" id="faqList"></div>
+</section>
+
+<section id="book" class="section alt">
+  <h2>Book an appointment</h2>
+  <p class="section-sub">Choose a treatment and a time slot. This practice form validates your details in the browser.</p>
+  <form id="bookingForm" novalidate>
+    <label>Your name <input name="name" required placeholder="e.g. Fatima Noor"></label>
+    <label>Phone <input name="phone" required placeholder="03xx-xxxxxxx"></label>
+    <label>Treatment
+      <select name="treatment" id="treatmentSelect" required></select>
+    </label>
+    <label>Preferred date <input type="date" name="date" required></label>
+    <label>Preferred time
+      <select name="time" required>
+        <option value="">Select a slot</option>
+        <option>10:00 AM</option><option>12:00 PM</option>
+        <option>3:00 PM</option><option>5:00 PM</option><option>7:00 PM</option>
+      </select>
+    </label>
+    <p class="form-error" id="formError" hidden></p>
+    <p class="form-success" id="formSuccess" hidden></p>
+    <button class="btn" type="submit">Request Appointment</button>
+  </form>
+</section>
+
+<footer>
+  <p>CarePoint Physiotherapy — sample practice website. All names, prices and details are fictional practice data, not medical advice.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
